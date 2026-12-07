@@ -256,6 +256,37 @@ footer b{color:var(--txt)!important}
  .hero .ph:after{background:linear-gradient(180deg,rgba(42,40,38,0) 55%,#2a2826 100%)}
  .hero .in{margin-top:-40px;padding-bottom:50px}
 }
+/* правки 07.12 вечер: чистый фон, красные акценты, красные полоски */
+:root{--bg:#FBF9F7;--rose:#9e1b22;--rose2:#c0262f}
+body{background:var(--bg)}
+.pc .sub,.sheet .sub,h2 i,.paper h2 i,.pc.mini .sub{color:var(--rose2)!important}
+.sign{color:var(--rose2)!important}
+.hero .sign{color:#f6d6d2!important}
+.hero h1 em{color:#f6d6d2!important}
+.final .btn,.final a.btn{background:var(--rose2)!important;border:1px solid var(--rose2)!important;color:#fff!important}
+.final .btn:hover{background:var(--rose)!important}
+.final .hand{color:var(--rose2)!important}
+.curtain{background:repeating-linear-gradient(90deg,#8e1a20 0 34px,#a3222a 34px 68px)!important}
+.paper{background:#fbf5ee!important}
+.cal .on:after{border-color:var(--rose2)!important}
+.cal .on b,.cal em{color:var(--rose2)!important}
+/* тёмная полоса: карточки + календарь (07.12) */
+#pins{background:#2a2826;box-shadow:0 0 0 100vmax #2a2826;clip-path:inset(0 -100vmax);padding-top:40px;padding-bottom:10px}
+#pins .kick{color:#f08a90!important}
+.darkband{background:#2a2826;color:#f4efec}
+.darkband h2{color:#fff}
+.darkband h2 i{color:#f08a90!important}
+.darkband .kick{color:#f08a90!important}
+.darkband .cal{border-color:rgba(255,255,255,.14)}
+.darkband .cal div{border-color:rgba(255,255,255,.14)}
+.darkband .cal small{color:#b9b1ad}
+.darkband .cal b{color:#fff!important}
+.darkband .cal div:not(.on) b{color:rgba(255,255,255,.55)!important}
+.darkband .cal .on:after{border-color:#e0444e!important;border-width:2px}
+.darkband .cal em{color:#f08a90!important}
+.darkband p{color:#ddd5d1}
+.darkband p b{color:#fff}
+#pins .pc{box-shadow:0 16px 40px rgba(0,0,0,.35)}
 </style>
 </head>
 <body>
@@ -282,7 +313,7 @@ footer b{color:var(--txt)!important}
     <button class="pc door reveal" data-open="done"><div class="d">04</div><h3>Сделаю за тебя</h3><div class="sub">под ключ</div><p>Твой ИИ-агент · упаковка аккаунта · Reels и карусели</p><div class="more">Открыть <b>→</b></div></button>
   </div>
 </div>
-<section style="padding-bottom:20px"><div class="wrap reveal">
+<section class="darkband" style="padding-bottom:50px"><div class="wrap reveal">
   <div class="kick" style="text-align:center">декабрь · что открыто</div>
   <h2 style="text-align:center">Календарь <i>запусков</i></h2>
   <div class="cal">
@@ -340,7 +371,7 @@ footer b{color:var(--txt)!important}
     ИНДИВИДУАЛЬНЫЙ ПРЕДПРИНИМАТЕЛЬ<br>
     <b style="color:#ddd">АЛДАТОВА АНТОНИНА КОНСТАНТИНОВНА</b><br>
     ИНН 840101129216 · ОГРНИП 326265100147201<br>
-    Телефон: <a href="tel:+79187729090">+7 (918) 772-90-90</a> · Email: <a href="mailto:antonina2413@mail.ru">antonina2413@mail.ru</a>
+    Email: <a href="mailto:antonina2413@mail.ru">antonina2413@mail.ru</a>
   </div>
   <div style="text-align:right">
     <a href="oferta.html">Публичная оферта</a><br>

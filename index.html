@@ -190,6 +190,72 @@ details.prog summary{color:var(--rose2)}
 @media(max-width:820px){.paper{padding:34px 22px}.stamp{width:64px;height:64px;font-size:9px;right:14px;top:14px}.cal em{font-size:9px}.big3 div{grid-template-columns:80px 1fr}.big3 b{font-size:46px}}
 
 @media(max-width:820px){.pins,.grid,.grid.two,.about,footer .wrap{grid-template-columns:1fr}.pins{margin-top:-10px}section{padding:56px 0}.pc{min-height:0}footer .wrap div:last-child{text-align:left!important}}
+/* ===== светлая тема (08.12) ===== */
+:root{--bg:#F6F0E8;--card:#fff;--card2:#fff;--line:rgba(58,36,34,.14);--txt:#2a1c1a;--mut:#7a6a64;--ink2:#4f3f3b;--rose:#7d1d21;--rose2:#a8343a}
+body{background:var(--bg);color:var(--txt);font-weight:400}
+/* hero: цветное фото на весь экран, снег */
+.hero{min-height:100vh;align-items:flex-end;padding:0;background:#1a1212}
+.hero .ph{position:absolute;inset:0;filter:none!important;background:url(hero.jpg) 62% 20%/cover no-repeat}
+.hero .ph:after{display:block;background:linear-gradient(180deg,rgba(20,12,12,.35) 0%,rgba(20,12,12,0) 30%,rgba(20,12,12,.55) 62%,rgba(20,12,12,.85) 100%)}
+.hero .in{padding:0 20px 70px}
+.top{color:#efe4de!important}
+.hero .kick{color:#f0b9b5!important}
+.hero h1{color:#fff;text-shadow:0 2px 30px rgba(0,0,0,.45)}
+.hero .sign{color:#f6d6d2!important}
+.hero p.lead{color:#efe7e2}
+.hero .btn{color:#fff!important;border-color:rgba(255,255,255,.7)!important}
+.hero .btn:hover{background:rgba(255,255,255,.12)!important}
+.hero .btn:first-child{border-color:var(--rose2)!important}
+/* карточки */
+.pc{background:#fff!important;border:1px solid var(--line)!important;box-shadow:0 10px 30px rgba(90,40,35,.06)}
+.pc:hover{border-color:var(--rose2)!important;box-shadow:0 18px 40px rgba(168,52,58,.14)}
+.pc p{color:var(--mut)}
+.pc .more{color:var(--txt)}
+.pc .more b{border-color:var(--line)}
+.pc:hover .more b{background:var(--rose2);border-color:var(--rose2);color:#fff}
+.pins{margin-top:10px}
+.kick{color:var(--rose2)!important}
+/* календарь */
+.cal small{color:var(--mut)}
+.cal b{color:#c9bcb5}
+.cal .on b{color:var(--rose2)}
+/* бумага на светлом */
+.curtain{background:repeating-linear-gradient(90deg,#efdcd5 0 34px,#f4e6e0 34px 68px)}
+.paper{box-shadow:0 20px 50px rgba(90,40,35,.12);background:#fffaf5}
+.seal{color:rgba(255,255,255,.55)}
+/* обо мне, вопросы, подвал */
+#about p{color:var(--ink2)!important}
+.about img{filter:none}
+.nums div,.faq details,details.prog{background:#fff!important;border-color:var(--line)!important}
+.faq details p{color:var(--ink2)}
+.big3 span{color:var(--ink2)}
+footer{color:var(--mut)}
+footer b{color:var(--txt)!important}
+/* всплывающие окна */
+.ov{background:rgba(42,28,26,.35)}
+.sheet{background:var(--bg)!important;border-left:1px solid var(--line)}
+.sheet p{color:var(--ink2)}
+.list li{color:var(--ink2)}
+.tbl td{color:var(--ink2)}
+.tbl td:last-child{color:var(--txt)}
+.x{background:#fff;color:var(--txt);border-color:var(--line)}
+.backb{color:var(--mut)}
+.backb:hover{color:var(--txt)}
+.wk .n{color:var(--rose2)}
+.wk span{color:var(--mut)}
+.hero .btn:first-child{background:var(--rose2)!important;border-color:var(--rose2)!important}
+.hero .btn:first-child:hover{background:var(--rose)!important}
+/* фото дальше, текст не на лице (08.12) */
+.hero{background:#2a2826}
+.hero .ph{background:url(hero.jpg) right max(4%,calc(50% - 600px)) top 0/auto 100% no-repeat,linear-gradient(180deg,#22211f,#3a3936 70%,#4a4a48)}
+.hero .ph:after{background:linear-gradient(90deg,rgba(30,28,26,.85) 0%,rgba(30,28,26,.55) 35%,rgba(30,28,26,0) 60%),linear-gradient(180deg,rgba(20,12,12,0) 70%,rgba(20,12,12,.6) 100%)}
+.hero .in>*{max-width:600px}
+@media(max-width:820px){
+ .hero{display:block;min-height:0}
+ .hero .ph{position:relative;inset:auto;height:118vw;max-height:640px;background:url(hero.jpg) 50% 0/cover no-repeat}
+ .hero .ph:after{background:linear-gradient(180deg,rgba(42,40,38,0) 55%,#2a2826 100%)}
+ .hero .in{margin-top:-40px;padding-bottom:50px}
+}
 </style>
 </head>
 <body>
@@ -199,10 +265,10 @@ details.prog summary{color:var(--rose2)}
   <div class="ph"></div>
   <div class="top"><span>Антонина Алдатова</span><span>КМВ · онлайн</span></div>
   <div class="in">
-    <div class="kick" style="color:#d8d0cb">нейросети · соцсети · UGC</div>
+    <div class="kick" >нейросети · соцсети · UGC</div>
     <h1>Тебе можно<br>проще</h1><div class="sign">карманный маркетолог Антонина Алдатова</div>
     <p class="lead">Помогаю мастерам и экспертам вести блог с нейросетями: учу делать самой или делаю за тебя. Маркетолог соцсетей с 2016 года.</p>
-    <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="#pins">Выбрать, что мне подходит ↓</a><button class="btn" data-open="diag" style="background:rgba(255,255,255,.06)!important">Бесплатная диагностика</button></div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="#pins">Выбрать, что мне подходит ↓</a><button class="btn" data-open="diag">Бесплатная диагностика</button></div>
     <div class="kick" style="margin:22px 0 0;letter-spacing:2px">🎄 декабрь: Нейроклуб уже идёт · UGC — с 12-го · Контент-дом — вторая группа с 15-го</div>
   </div>
 </header>
@@ -244,7 +310,7 @@ details.prog summary{color:var(--rose2)}
   <div class="reveal">
     <div class="kick">Обо мне</div>
     <h2>Антонина <i>Алдатова</i></h2>
-    <p style="color:#cfc7c2;margin-top:18px">17 лет была мастером маникюра, 5 лет управляла своим салоном и там же научилась продвигать его в соцсетях. Маркетолог социальных сетей с 2016 года, нейросети изучаю и внедряю с 2023-го. Мне важно, чтобы тебе было проще: идею можно взять и завтра же применить.</p>
+    <p style="margin-top:18px">17 лет была мастером маникюра, 5 лет управляла своим салоном и там же научилась продвигать его в соцсетях. Маркетолог социальных сетей с 2016 года, нейросети изучаю и внедряю с 2023-го. Мне важно, чтобы тебе было проще: идею можно взять и завтра же применить.</p>
     <div class="nums"><div><b>17</b><span>лет в своём деле</span></div><div><b>2016</b><span>в маркетинге соцсетей</span></div><div><b>2023</b><span>работаю с нейросетями</span></div></div>
   </div>
 </div></section>
@@ -425,7 +491,7 @@ details.prog summary{color:var(--rose2)}
 const c=document.getElementById('snow'),x=c.getContext('2d');let W,H,F=[];
 function rs(){W=c.width=innerWidth;H=c.height=innerHeight}rs();addEventListener('resize',rs);
 for(let i=0;i<140;i++)F.push({x:Math.random(),y:Math.random(),r:Math.random()*2.2+.4,s:Math.random()*.6+.25,w:Math.random()*Math.PI*2});
-(function d(){if(c.width!==innerWidth||c.height!==innerHeight)rs();x.clearRect(0,0,W,H);x.fillStyle='rgba(255,255,255,.85)';for(const f of F){f.y+=f.s/H;f.w+=.01;f.x+=Math.sin(f.w)*.35/W;if(f.y>1){f.y=-.01;f.x=Math.random()}x.beginPath();x.arc(f.x*W,f.y*H,f.r,0,7);x.fill()}requestAnimationFrame(d)})();
+(function d(){if(c.width!==innerWidth||c.height!==innerHeight)rs();x.clearRect(0,0,W,H);x.fillStyle='rgba(255,255,255,.95)';x.shadowColor='rgba(168,52,58,.45)';x.shadowBlur=4;for(const f of F){f.y+=f.s/H;f.w+=.01;f.x+=Math.sin(f.w)*.35/W;if(f.y>1){f.y=-.01;f.x=Math.random()}x.beginPath();x.arc(f.x*W,f.y*H,f.r,0,7);x.fill()}requestAnimationFrame(d)})();
 // появление
 const io=new IntersectionObserver(e=>e.forEach(k=>{if(k.isIntersecting){k.target.classList.add('on');io.unobserve(k.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(e=>io.observe(e));

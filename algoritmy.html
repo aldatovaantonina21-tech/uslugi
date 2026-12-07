@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Как Instagram решает, кому показать твой ролик — гайд Антонины Алдатовой</title>
+<meta name="description" content="Гайд по алгоритмам Instagram простыми словами: досмотры, пересылки, поиск, хэштеги, пробные рилс.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Infant:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@300;400;600;700&family=Bad+Script&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F6F0E8;--txt:#2a1c1a;--ink2:#4f3f3b;--mut:#7a6a64;--line:rgba(58,36,34,.14);--rose:#7d1d21;--rose2:#a8343a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font:17px/1.6 Manrope,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+#snow{position:fixed;inset:0;pointer-events:none;z-index:50}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+.hand{font-family:'Bad Script',cursive;color:var(--rose2)}
+.kick{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--rose2);font-weight:600}
+/* шапка */
+.top{background:#2a2826 radial-gradient(ellipse at 80% 0%,rgba(168,52,58,.35),transparent 60%);color:#fff;padding:26px 0 90px;position:relative}
+.nav{display:flex;justify-content:space-between;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#efe4de}
+.nav a{text-decoration:none}
+.top .kick{color:#f0b9b5;margin-top:80px}
+h1{font-family:'Cormorant Infant',serif;font-weight:500;font-size:clamp(44px,8vw,86px);line-height:.95;text-transform:uppercase;margin-top:18px}
+.top .hand{color:#f6d6d2;font-size:clamp(26px,4vw,36px);display:block;margin-top:14px;transform:rotate(-3deg);transform-origin:left}
+.top p{color:#e6dcd7;max-width:560px;margin-top:26px;font-weight:300}
+/* содержание */
+.toc{background:#fff;border:1px solid var(--line);margin-top:-50px;position:relative;z-index:2;padding:26px 28px;box-shadow:0 20px 50px rgba(90,40,35,.1)}
+.toc ol{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px 26px;margin-top:14px;counter-reset:t}
+.toc li{counter-increment:t;font-size:15px}
+.toc li a{text-decoration:none;display:flex;gap:10px}
+.toc li a:before{content:counter(t,decimal-leading-zero);font-family:'Cormorant Infant',serif;color:var(--rose2);font-size:18px;line-height:1.3}
+.toc li a:hover{color:var(--rose2)}
+/* пункты */
+.step{background:#fff;border:1px solid var(--line);padding:34px 32px 30px;margin-top:22px;position:relative;box-shadow:0 10px 30px rgba(90,40,35,.05);scroll-margin-top:20px}
+.step .n{font-family:'Cormorant Infant',serif;font-size:64px;line-height:.8;color:var(--rose2);font-weight:400}
+.step h2{font-family:'Cormorant Infant',serif;font-weight:500;font-size:clamp(30px,4.6vw,42px);line-height:1.05;margin:10px 0 14px}
+.step p{color:var(--ink2);margin-top:10px}
+.step ul{list-style:none;margin-top:14px;display:grid;gap:10px}
+.step li{padding-left:28px;position:relative;color:var(--ink2)}
+.step li:before{content:'//';position:absolute;left:0;color:var(--rose2);font-size:14px;top:2px}
+.step b{color:var(--txt)}
+.do{margin-top:18px;background:#fbf3ee;border-left:3px solid var(--rose2);padding:14px 18px;color:var(--txt);font-size:16px}
+.do:before{content:'Что делать: ';font-weight:700;color:var(--rose2)}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+.trio div{border:1px solid var(--line);padding:16px}
+.trio b{font-family:'Cormorant Infant',serif;font-size:30px;font-weight:500;color:var(--rose2);display:block;line-height:1}
+.trio span{font-size:14px;color:var(--mut)}
+/* шпаргалка на бумаге */
+.curtain{background:repeating-linear-gradient(90deg,#efdcd5 0 34px,#f4e6e0 34px 68px);padding:60px 0 80px;margin-top:60px}
+.paper{background:#fffaf5;max-width:760px;margin:0 auto;padding:44px 40px;position:relative;box-shadow:0 20px 50px rgba(90,40,35,.12);
+ -webkit-mask:radial-gradient(circle 7px at 7px 50%,transparent 98%,#000) -7px 0/100% 22px repeat-y,linear-gradient(#000,#000);mask-composite:intersect}
+.paper h2{font-family:'Cormorant Infant',serif;font-weight:500;font-size:clamp(34px,5vw,48px);text-transform:uppercase;line-height:1}
+.paper h2 i{font-family:'Bad Script';font-style:normal;text-transform:none;color:var(--rose2);font-size:.6em;display:block;margin-top:4px}
+.paper ul{list-style:none;margin-top:20px;display:grid;gap:12px}
+.paper li{padding-left:28px;position:relative;color:var(--ink2)}
+.paper li:before{content:'✓';position:absolute;left:0;color:var(--rose2);font-weight:700}
+.stamp{position:absolute;right:26px;top:22px;width:86px;height:86px;border:2px solid rgba(168,52,58,.7);border-radius:50%;display:grid;place-items:center;color:var(--rose2);font:600 11px/1.2 Manrope;text-align:center;transform:rotate(12deg);letter-spacing:1px}
+.stamp:before{content:'';position:absolute;inset:6px;border:1px dashed rgba(168,52,58,.6);border-radius:50%}
+.seal{width:100px;height:100px;margin:-50px auto 0;position:relative;z-index:3;border-radius:50%;background:radial-gradient(circle at 35% 30%,#d7343a,#9b1419 55%,#6a0c10);box-shadow:0 8px 20px rgba(0,0,0,.3),inset 0 -6px 12px rgba(0,0,0,.35);display:grid;place-items:center;color:rgba(255,255,255,.55);font-size:36px}
+/* финал */
+.final{text-align:center;padding:70px 0 40px}
+.final h2{font-family:'Cormorant Infant',serif;font-weight:500;font-size:clamp(36px,6vw,56px);text-transform:uppercase;line-height:1}
+.final p{color:var(--ink2);max-width:540px;margin:16px auto 28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:17px 34px;background:var(--rose2);color:#fff;text-decoration:none;font-weight:600;letter-spacing:1px;transition:.25s;margin:6px}
+.btn:hover{background:var(--rose)}
+.btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--rose2)}
+.btn.ghost:hover{background:var(--rose2);color:#fff}
+.note{font-size:13px;color:var(--mut);text-align:center;padding:30px 20px 50px;max-width:640px;margin:0 auto}
+.reveal{opacity:0;transform:translateY(24px);transition:.9s cubic-bezier(.2,.7,.2,1)}
+.reveal.on{opacity:1;transform:none}
+@media(max-width:700px){.toc ol,.trio{grid-template-columns:1fr}.step{padding:26px 22px}.paper{padding:34px 22px}.stamp{width:64px;height:64px;font-size:9px;right:14px;top:14px}}
+</style>
+</head>
+<body>
+<canvas id="snow"></canvas>
+
+<header class="top"><div class="wrap">
+  <div class="nav"><a href="./">Антонина Алдатова</a><span>гайд · декабрь 2026</span></div>
+  <div class="kick">бесплатный гайд</div>
+  <h1>Как Instagram решает, кому показать твой ролик</h1>
+  <span class="hand">алгоритмы простыми словами</span>
+  <p>Без слухов и «секретных фишек». Только то, что Instagram и его глава Адам Моссери говорили сами, и что с этим делать в твоём блоге уже завтра.</p>
+</div></header>
+
+<main class="wrap">
+  <nav class="toc reveal">
+    <div class="kick">что внутри</div>
+    <ol>
+      <li><a href="#s1">Алгоритма «одного» нет</a></li>
+      <li><a href="#s2">Три главных сигнала для рилс</a></li>
+      <li><a href="#s3">Чужое не продвигают</a></li>
+      <li><a href="#s4">Хэштеги больше не дают охват</a></li>
+      <li><a href="#s5">Слова в тексте = поиск</a></li>
+      <li><a href="#s6">Пробные рилс</a></li>
+      <li><a href="#s7">Рилс до 3 минут</a></li>
+      <li><a href="#s8">Второй шанс карусели</a></li>
+      <li><a href="#s9">Понятная тема блога</a></li>
+      <li><a href="#s10">Шпаргалка на каждый день</a></li>
+    </ol>
+  </nav>
+
+  <section class="step reveal" id="s1"><div class="n">01</div>
+    <h2>Алгоритма «одного» нет</h2>
+    <p>У ленты, рилс, сторис и поиска разные правила. <b>Сторис</b> видят в основном твои подписчики. <b>Рилс</b> в основном уходят новым людям.</p>
+    <div class="do">сторис — чтобы прогревать своих, рилс — чтобы приходили новые.</div>
+  </section>
+
+  <section class="step reveal" id="s2"><div class="n">02</div>
+    <h2>Три главных сигнала для рилс</h2>
+    <p>Моссери прямо называл три вещи, на которые Instagram смотрит больше всего:</p>
+    <div class="trio">
+      <div><b>досмотры</b><span>сколько смотрят и досматривают ли до конца</span></div>
+      <div><b>отправки</b><span>сколько людей переслали ролик в личку</span></div>
+      <div><b>лайки</b><span>насколько ролик понравился тем, кто увидел</span></div>
+    </div>
+    <p>Для охвата новых людей самый сильный сигнал — <b>отправки</b>. Если ролик пересылают подругам, Instagram понимает: он полезен и его стоит показать дальше.</p>
+    <div class="do">крючок в первые 1–3 секунды (кадр и текст), ролик без «воды», и снимай то, что хочется переслать: «скинь подруге, которая…».</div>
+  </section>
+
+  <section class="step reveal" id="s3"><div class="n">03</div>
+    <h2>Чужое и перезалитое не продвигают</h2>
+    <p>Instagram продвигает оригинальный контент. Ролик, скачанный из TikTok с водяным знаком или перезалитый с чужого аккаунта, в рекомендации почти не попадёт.</p>
+    <div class="do">снимай своё. Тренды можно, но в своей подаче и со своим лицом.</div>
+  </section>
+
+  <section class="step reveal" id="s4"><div class="n">04</div>
+    <h2>Хэштеги больше не дают охват</h2>
+    <p>С декабря 2025 года в посте можно поставить <b>максимум 5 хэштегов</b>. Instagram сам говорит: хэштег — это метка темы, а не способ получить охват. Блок из 30 тегов в конце поста больше не работает.</p>
+    <div class="do">до 5 точных хэштегов или вообще без них. Силы лучше вложить в текст.</div>
+  </section>
+
+  <section class="step reveal" id="s5"><div class="n">05</div>
+    <h2>Слова в тексте = поиск</h2>
+    <p>Поиск Instagram читает подпись, текст на видео и имя профиля. С 2025 года публичные посты могут попадать и в поиск Google.</p>
+    <div class="do">пиши словами, которые набирает твой клиент: «маникюр Пятигорск», «юрист по разводам», «торт на заказ Ессентуки». Не только красивые фразы.</div>
+  </section>
+
+  <section class="step reveal" id="s6"><div class="n">06</div>
+    <h2>Пробные рилс</h2>
+    <p>Есть функция «Пробный ролик»: Instagram сначала показывает ролик только тем, кто на тебя не подписан. Если он зашёл — можно оставить его в профиле.</p>
+    <div class="do">проверяй смелые идеи и новые форматы пробными рилс, не пугая своих подписчиков.</div>
+  </section>
+
+  <section class="step reveal" id="s7"><div class="n">07</div>
+    <h2>Рилс до 3 минут тоже рекомендуются</h2>
+    <p>С 2025 года в рекомендации попадают ролики длиной до 3 минут. Короткий ролик досмотреть проще, но длинный тоже наберёт охваты, если держит внимание.</p>
+    <div class="do">длина — по смыслу. Сказала главное — заканчивай.</div>
+  </section>
+
+  <section class="step reveal" id="s8"><div class="n">08</div>
+    <h2>У карусели есть второй шанс</h2>
+    <p>Если человек не листнул карусель, Instagram может снова показать её в ленте, но уже со второго слайда.</p>
+    <div class="do">второй слайд — это второй крючок, а не «введение». Делай его таким же цепляющим, как обложку.</div>
+  </section>
+
+  <section class="step reveal" id="s9"><div class="n">09</div>
+    <h2>Чем понятнее тема блога, тем проще найти твоих людей</h2>
+    <p>Люди сами настраивают, какие темы им показывать в рекомендациях. Блог «обо всём» алгоритму сложно кому-то предложить. Блог «маникюр и уход за руками в КМВ» — легко.</p>
+    <div class="do">сформулируй, про что твой блог, в одну фразу, и держись её в 7 из 10 публикаций.</div>
+  </section>
+</main>
+
+<div class="curtain" id="s10"><div class="wrap"><div class="paper reveal">
+  <div class="stamp">КМВ<br>2026</div>
+  <div class="kick">10 · шпаргалка</div>
+  <h2>Каждый день <i>коротко</i></h2>
+  <ul>
+    <li><b>Рилс:</b> крючок в первые секунды, польза или эмоция, повод переслать</li>
+    <li><b>Сторис:</b> общение, опросы, ответы — для тех, кто уже с тобой</li>
+    <li><b>Карусели:</b> польза, которую сохраняют, и сильный второй слайд</li>
+    <li><b>Подпись:</b> слова, по которым тебя ищут, и один призыв</li>
+    <li><b>Только своё:</b> без водяных знаков и перезаливов</li>
+    <li><b>Хэштеги:</b> до 5 штук или без них</li>
+  </ul>
+</div></div></div>
+<div class="seal">❄</div>
+
+<section class="final"><div class="wrap reveal">
+  <div class="hand" style="font-size:28px">а что мешает охватам у тебя?</div>
+  <h2>Разберу твой профиль</h2>
+  <p>Напиши мне, чем занимаешься, и скинь ссылку на свой аккаунт. Подскажу, что мешает охватам и с чего начать.</p>
+  <a class="btn" href="https://t.me/antonina_aldatova" target="_blank">Написать в Telegram</a>
+  <a class="btn ghost" href="./">Мои форматы работы</a>
+</div></section>
+
+<p class="note">Гайд основан на публичных заявлениях Instagram и Адама Моссери. Instagram регулярно меняется — я обновляю гайд, когда выходят новые правила.<br>© 2026 Антонина Алдатова</p>
+
+<script>
+const c=document.getElementById('snow'),x=c.getContext('2d');let W,H,F=[];
+function rs(){W=c.width=innerWidth;H=c.height=innerHeight}rs();addEventListener('resize',rs);
+for(let i=0;i<110;i++)F.push({x:Math.random(),y:Math.random(),r:Math.random()*2.2+.4,s:Math.random()*.6+.25,w:Math.random()*Math.PI*2});
+(function d(){x.clearRect(0,0,W,H);x.fillStyle='rgba(255,255,255,.95)';x.shadowColor='rgba(168,52,58,.45)';x.shadowBlur=4;for(const f of F){f.y+=f.s/H;f.w+=.01;f.x+=Math.sin(f.w)*.35/W;if(f.y>1){f.y=-.01;f.x=Math.random()}x.beginPath();x.arc(f.x*W,f.y*H,f.r,0,7);x.fill()}requestAnimationFrame(d)})();
+const io=new IntersectionObserver(e=>e.forEach(k=>{if(k.isIntersecting){k.target.classList.add('on');io.unobserve(k.target)}}),{threshold:.1});
+document.querySelectorAll('.reveal').forEach(e=>io.observe(e));
+</script>
+</body>
+</html>
